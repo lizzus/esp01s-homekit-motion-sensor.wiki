@@ -17,9 +17,13 @@ La procedura è quindi andata a buon fine e possiamo passare allo step successiv
 `0x0 rboot.bin 0x1000 blank_config.bin 0x2000 otaboot.bin`
 Nota: se stai usando una vecchia versione di esptool, devi cambiare `-fs 1MB` con `-fs 8m`
 Effettuato l'erase dovreste avere un messaggio come il seguente:
-`Chip erase completed successfully in 0.0s`
+`Hash of data verified.`
+
+`Leaving...`
 `Hard resetting via RTS pin...`
-Effettuata questo passaggio scollegate il cavo che avevate
+Effettuato questo scollegate il cavo connesso a VCC. Scollegate quindi il cavo collegato a GPIO0 e ricollegate il cavo connesso a VCC. 
+
+## Terzo step: condigurazione OTA:
 You must configure wifi network and OTA repository. To configure wifi settings, device generates its own Wifi in AP mode. You must connect to it in order to setup your wifi network. Simply take your iOS device, go to Setting -> Wi-Fi, and search a SSID with LCM- followed of last MAC address, connect to it, and wait a few seconds until a web appears showing you all wifi networks that the device has found. Select yours, and enter password. Don't touch Join button yet!!
 Now, you must configure OTA repository as well. It's very important that you configure it right, because you can not change it in the future (If you make a mistake, you must erase and flash device again).
 
