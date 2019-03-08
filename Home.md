@@ -27,12 +27,13 @@ Ora andremo a configurare la rete wi-fi e la repositery da installare. Il dispos
 
 ![](https://www.twibuk.com/upload/photos/2019/03/9Cs5k9YbGvtueHqBeaDP_08_cc4fa9f55661c0c76ef54e0f6c73c54a_image.jpg)
 
-Per configurare le impostazioni wi-fi To configure wifi settings, device generates its own Wifi in AP mode. You must connect to it in order to setup your wifi network. Simply take your iOS device, go to Setting -> Wi-Fi, and search a SSID with LCM- followed of last MAC address, connect to it, and wait a few seconds until a web appears showing you all wifi networks that the device has found. Select yours, and enter password. Don't touch Join button yet!!
-Now, you must configure OTA repository as well. It's very important that you configure it right, because you can not change it in the future (If you make a mistake, you must erase and flash device again).
-
-OTA repository: **lizzus/esp01s-homekit-motion-sensor**
-OTA binary file: **main.bin**
-
+Procedete con questo ordine, assicuratevi di aver seguito tutti e 5 i punti prima di premere il tasto Join!
+1. selezionate la rete wifi a cui volete connettere il dispositivo
+2. nel campo _Password_ inserite la password della rete wi-fi selezionata
+3. sostituite il testo presente nel campo _OTA repositery_ con **lizzus/esp01s-homekit-motion-sensor**
+4. non modificare il testo presente nel campo _OTA Binary File_ e quindi lasciate la voce **main.bin**
+5. premete il pulsante **Join**
+Una volta cliccato il tasto join il vostro device inizierà a scaricare l'ultima release del firmware direttamente dalla repositery GitHub. Questa procedura impiega circa 5-7 minuti. 
 To finish initial setup, click Join button and wait about 7 minutes until process finish (While installation is working, device doesn't show anything, and buttons don't work). After that, LED turns on for a couple of seconds and you will be able to add your accessory to your HomeKit ecosystem using Home App.
 Note: If installation fails, you must start all process again from step 2.
 
