@@ -25,7 +25,7 @@ Effettuato questo scollegate il cavo connesso a VCC. Scollegate quindi il cavo c
 ## Terzo step: configurazione OTA:
 Ora andremo a configurare la rete wi-fi e la repositery da installare. Il dispositivo, una volta avviato genera una sua rete wifi che inizia con **LCM** ed è seguita dagli ultimi numeri del mac address. Per iniziare la configurazione iniziamo con il collegare un dispositivo iOS a questa rete (sarà sufficiente andare in _Impostazioni_ --> _Wi-Fi_ e cercare tra le varie reti raggiungibili la rete che inizia con _LCM-_ e collegarci). Dopo alcuni secondi si aprirà automaticamente una finestra come quella nell'immmagine qui sotto
 
-![](https://www.twibuk.com/upload/photos/2019/03/9Cs5k9YbGvtueHqBeaDP_08_cc4fa9f55661c0c76ef54e0f6c73c54a_image.jpg)
+![](https://www.twibuk.com/upload/photos/2019/03/g9xA58KNABsqWrBnVXtv_08_a16f25e0caa9880382ca8dec6f78a99c_image.jpg)
 
 Procedete con questo ordine, assicuratevi di aver seguito tutti e 5 i punti prima di premere il tasto Join!
 1. selezionate la rete wifi a cui volete connettere il dispositivo
@@ -33,29 +33,17 @@ Procedete con questo ordine, assicuratevi di aver seguito tutti e 5 i punti prim
 3. sostituite il testo presente nel campo _OTA repositery_ con **lizzus/esp01s-homekit-motion-sensor**
 4. non modificare il testo presente nel campo _OTA Binary File_ e quindi lasciate la voce **main.bin**
 5. premete il pulsante **Join**
-Una volta cliccato il tasto join il vostro device inizierà a scaricare l'ultima release del firmware direttamente dalla repositery GitHub. Questa procedura impiega circa 5-7 minuti. 
-To finish initial setup, click Join button and wait about 7 minutes until process finish (While installation is working, device doesn't show anything, and buttons don't work). After that, LED turns on for a couple of seconds and you will be able to add your accessory to your HomeKit ecosystem using Home App.
-Note: If installation fails, you must start all process again from step 2.
+Una volta cliccato il tasto join il vostro device inizierà a scaricare l'ultima release del firmware direttamente dalla repositery GitHub. Questa procedura impiega circa 5-7 minuti. Durante questo tempo potrete osservare il led blu lampeggiare ripetutamente.
+Nota: se questo step fallisce dovrete iniziare la procedura dal primo step..
 
-OTA Config image
+## Quarto step: installazione nell'app Casa:
+Seguite le normali procedure per aggiungere un dispositivo all'applicazione Casa di Apple. 
+Non appena l'app vi chiederà di inquadrare il codice di configurazione di HomeKit, inquadrate la seguente immagine:
 
-Installation without OTA
-Download main.bin from Binary Releases, rboot.bin and blank_config.bin.
+![](https://www.twibuk.com/upload/photos/2019/03/i4lnpSORcY2Yas59AY18_08_a16f25e0caa9880382ca8dec6f78a99c_image.jpg)
 
-Then, continue with point 2 of Installation with OTA replacing otaboot.bin with main.bin, and ignore OTA configuration part.
-
-HomeKit setup
-In your iOS device, open Home App and follow normal steps to add a new accessory.
-
-Pairing code:
-
-Pairing code image
-
+(nel qual caso non riusciste a far inquadrare correttamente il codice al vostro device, cliccate su "_Non hai il codice o non puoi scansionarlo?_" poi andate alla voce "_codice manuale_" e cliccate su "_inserisci codice_". Inserisci quindi il codice a 8 cifre seguente:
 021-82-017
-Pairing setup takes about 30 seconds. Once pairing has finished right, LED turns on for a few seconds.
 
-Note: If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured).
-
-
-
-All configured settings has been removed and device is restarting. This removes HomeKit and wifi settings, and your device will go to Access Point mode next time in order to reconfigure wifi (Now device is called RavenCore- followed of last MAC address), but NOT remove OTA repo settings.
+L'operazione di pairing del tuo dispositivo impiega circa 30-60 secondi. Non appena terminata la procedura di pariring i ledi si accendono per qualche secondo. 
+Nota: se il pairing fallisce sarà sufficiente riavviare il vostro dispositivo e procedere nuovamente con questo step (non la procedura dall'inizio).
